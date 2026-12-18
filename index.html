@@ -29,6 +29,15 @@
     ol small { color:var(--muted); }
     dl { padding-left:18px; } dt { font-weight:600; } dd { color:var(--muted); margin:0 0 8px; }
     .gallery img { width:100%; border-radius:12px; margin-top:12px; }
+    a.video { display:flex; align-items:center; gap:16px; margin-top:10px; padding:12px; background:var(--card);
+              border-radius:10px; color:var(--fg); text-decoration:none; text-align:left; transition:transform .1s, background .2s; }
+    a.video:hover { background:#26402f; transform:translateY(-1px); }
+    .thumb { position:relative; flex:none; width:64px; height:96px; border-radius:8px; overflow:hidden; }
+    .thumb img { width:100%; height:100%; object-fit:cover; filter:saturate(.6) sepia(.25) hue-rotate(50deg) brightness(.85); }
+    .thumb::after { content:"▶"; position:absolute; inset:0; display:grid; place-items:center;
+                    color:var(--fg); font-size:.9rem; text-shadow:0 1px 4px rgba(0,0,0,.6); }
+    a.video strong { display:block; }
+    a.video small { color:var(--muted); }
     footer { margin-top:32px; color:var(--muted); font-size:.8rem; }
   </style>
 </head>
@@ -45,6 +54,10 @@
       <li><a class="link" href="https://www.deezer.com/album/1161100481">Deezer <span>Escutar</span></a></li>
       <li><a class="link" href="https://music.amazon.com/albums/B0HTMSFKY4">Amazon Music <span>Ouvir</span></a></li>
     </ul>
+    <a class="video" href="https://youtube.com/shorts/ENGGTxJ8ooc">
+      <span class="thumb"><img src="https://i.ytimg.com/vi/ENGGTxJ8ooc/oardefault.jpg" alt="" loading="lazy"></span>
+      <span><strong>Bastidores da gravação</strong><small>Vídeo curto no YouTube</small></span>
+    </a>
     <h2>Faixas</h2>
     <ol>
       <li>As Plantas da Mamãe <small>(Thiago Sousa)</small></li>
